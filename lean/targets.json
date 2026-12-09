@@ -24,6 +24,30 @@
           "value": "本题考察在每个 $p^6$ 阶上，全交换图能否丢失等斜所保留的群结构。等斜保留中心商群、导出子群以及二者与交换子映射的相容性。"
         }
       },
+      "review": {
+        "boundary_cases": "The quantifier includes 2 and requires order 64 there. The full graph retains the identity and center and is loopless.",
+        "correspondence": {
+          "conclusion": "The same group pair must have isomorphic full commuting graphs and be non-isoclinic at each prime.",
+          "correspondence": "The graph and derived subgroup use the whole carrier and the source commutator convention. The isoclinism condition on representatives is equivalent to commuting with the source commutator map on central cosets.",
+          "definitions": "The full graph comes from section 1, page 2. Section 2 gives the center on page 3 and the commutator and derived subgroup on page 4. Section 9 defines isoclinism on page 39.",
+          "hypotheses": "The target picks a natural prime and requires both group witnesses to be finite, with order p⁶ each.",
+          "reviewer": "site-review-PgZwCNhKLKcDdG4V30VnLaJueVYkoLNzhdW2sJLLLA8",
+          "scope": "The target registers the all-prime existence question. The broader question about the structure of pairs with isomorphic commuting graphs is an independent first sentence on the same page.",
+          "source_statement": "Question 4, second sentence in section 9, page 40 of arXiv:2305.07301v5 asks whether non-isoclinic examples exist at every prime-sixth order."
+        },
+        "dependencies": "The frozen definitions use Mathlib’s simple graphs, subgroup closure, centers, quotient groups and cardinalities. The separate proof cites the registered, fixed TrureTuring result.",
+        "domains": "Primes are natural numbers. Group witnesses are bundled finite groups. The graphs use the full carriers, and the isoclinism maps are multiplicative equivalences.",
+        "evidence": {
+          "audit_sha256": "b20da0bd6625cc5d333af6b58fc945c345d8a3056d4065c50d207b622ad73331",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f0587d1f4bd006222adfe8d5d4910bc0b3f059b00476fa88ef0649ca18c5acdd"
+        },
+        "nonvacuity": "The prime premise has concrete instances. The source specifically reports examples at 2, 3 and 5 in its discussion preceding Question 4.",
+        "preparer": "site-publication-d04c8f7f2baa4cb73f9ada605b1471838e025cd0",
+        "reviewer": "site-review-PgZwCNhKLKcDdG4V30VnLaJueVYkoLNzhdW2sJLLLA8",
+        "source_sha256": "773dd7f7a035103f4108a0103dc6b2c0c18e4cb58276c37ced004e6fdb6c03d0",
+        "target_digest": "7b7293b25e503e4ac401e21ef7a4234cb990a36717e6d48e116e3b9cdd0fdeca"
+      },
       "source": {
         "authors": [
           "V. Arvind",
@@ -37,7 +61,7 @@
         "revision": "d04c8f7f2baa4cb73f9ada605b1471838e025cd0",
         "sha256": "773dd7f7a035103f4108a0103dc6b2c0c18e4cb58276c37ced004e6fdb6c03d0"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "7b7293b25e503e4ac401e21ef7a4234cb990a36717e6d48e116e3b9cdd0fdeca"
     }
   }
