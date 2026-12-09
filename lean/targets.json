@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261209-220444-C6E9-ArvindCommutingGraphQ4PrimeSixth",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Is it true that for every prime $p$, there exist finite groups $G$ and $H$ of order $p^6$ each such that their full commuting graphs $\\Gamma(G)$ and $\\Gamma(H)$ are isomorphic, but $G$ and $H$ are not isoclinic?",
+          "title": "Non-isoclinic groups with isomorphic commuting graphs at every prime-sixth order (Arvind–Cameron–Ma–Maslova, Question 4)",
+          "value": "The question asks how much group structure the full commuting graph can forget, uniformly at each order $p^6$. Isoclinism retains the compatible group structure of the central quotient and derived subgroup."
+        },
+        "zh": {
+          "statement": "对每个素数 $p$，是否都存在两个阶数同为 $p^6$ 的有限群 $G$ 和 $H$，使得它们的全交换图 $\\Gamma(G)$ 和 $\\Gamma(H)$ 同构，而 $G$ 与 $H$ 不等斜？",
+          "title": "每个素数六次幂阶上具有同构交换图的非等斜群（Arvind–Cameron–Ma–Maslova 问题 4）",
+          "value": "本题考察在每个 $p^6$ 阶上，全交换图能否丢失等斜所保留的群结构。等斜保留中心商群、导出子群以及二者与交换子映射的相容性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "V. Arvind",
+          "Peter J. Cameron",
+          "Xuanlong Ma",
+          "Natalia V. Maslova"
+        ],
+        "locator": "§9, Question 4, second sentence, p. 40. The full commuting graph is defined in §1, p. 2, the commutator and derived subgroup in §2, p. 4, and isoclinism in §9, p. 39.",
+        "path": "README.md",
+        "prior_credit": "Arvind, Cameron, Ma, and Maslova ask the all-prime question in §9, p. 40, following examples credited to Eamonn O’Brien at primes 2, 3, and 5. TrureTuring contributors formalized the affirmative answer for every prime, including 2, in D5.S3.FiniteGroups.Heisenberg.CommutingGraphQ4.result at revision 0bfd2147cbda680ea2e9b4872abf86ad8ca7d1e5. The Blueprint credits Tau Ceti for the generic Heisenberg-group API used in the construction.",
+        "revision": "d04c8f7f2baa4cb73f9ada605b1471838e025cd0",
+        "sha256": "773dd7f7a035103f4108a0103dc6b2c0c18e4cb58276c37ced004e6fdb6c03d0"
+      },
+      "state": "preparing",
+      "target_digest": "7b7293b25e503e4ac401e21ef7a4234cb990a36717e6d48e116e3b9cdd0fdeca"
+    }
+  }
 }
